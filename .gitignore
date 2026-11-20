@@ -1,0 +1,41 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Raw API data - do not commit potentially large dumps
+data/raw/*
+!data/raw/.gitkeep
+
+# Airflow logs
+logs/*
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python type checking
+.mypy_cache/
+.pyright/
